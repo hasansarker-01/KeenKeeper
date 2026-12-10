@@ -12,14 +12,6 @@ KeenKeeper is a personal friendship tracker. See who you have not talked to in a
 
 Next.js 15 (App Router), React 19, Tailwind CSS 4, Recharts, and a JSON data source (`public/friends.json`).
 
-## Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-Open http://localhost:3000.
 
 ## Project Structure
 
